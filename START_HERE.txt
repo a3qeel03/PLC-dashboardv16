@@ -1,0 +1,14 @@
+START HERE
+
+1. Extract this ZIP.
+2. Open the extracted folder.
+3. Upload the CONTENTS of this folder to your GitHub repository root.
+   Do not upload only the ZIP file.
+   Do not place the whole folder inside another folder in GitHub.
+4. Confirm package.json is visible on the first page of your GitHub repository.
+5. Go to Settings > Pages > Build and deployment > GitHub Actions.
+6. Wait for the Actions deployment to finish.
+
+
+WINDOWS FLAG FIX:
+The Brazil flag is an inline SVG, not an emoji, so it displays correctly on Windows browsers.
